@@ -1,0 +1,7 @@
+KIND,TAG,NAME,LOCATION,FIELD1,FIELD2,FIELD3
+KIT,LAB-101,Arduino Uno R4 WiFi Kit,Rack A - Shelf 1,ARD-88412,false,
+KIT,LAB-102,Raspberry Pi 5 (8GB) Bundle,Rack A - Shelf 2,RPI-99201,true,Batch 45-K Team 2
+KIT,LAB-103,Rigol Digital Oscilloscope,Bench 04,RIG-55109,false,
+CON,CON-201,ESP32-S3 Dev Modules,Cabinet B - Drawer 1,4,5,
+CON,CON-202,Dupont Jumper Wire Sets,Cabinet B - Drawer 3,28,10,
+CON,CON-203,9V Alkaline Batteries,Cabinet C - Drawer 2,3,6,

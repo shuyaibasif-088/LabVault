@@ -1,0 +1,21 @@
+# Compiled Java classes and Eclipse build output
+/bin/
+/target/
+/build/
+/out/
+*.class
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.swp
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Optional: uncomment below only if you do not want Eclipse metadata files pushed
+# .metadata/
+# .recommenders/
